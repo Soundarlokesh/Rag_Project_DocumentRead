@@ -1,0 +1,10 @@
+Artificial Intelligence is the simulation of human intelligence by machines.
+Machine Learning is a subset of AI that enables systems to learn from data.
+Deep Learning uses neural networks with many layers to analyze data.
+Natural Language Processing allows machines to understand human language.
+RAG stands for Retrieval Augmented Generation. It combines search with LLMs.
+Vector databases store embeddings and allow similarity search.
+Embeddings are numerical representations of text in vector space.
+ChromaDB is an open source vector database for AI applications.
+Groq provides fast LLM inference using custom hardware called LPUs.
+Python is the most popular language for AI and machine learning projects.

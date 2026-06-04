@@ -1,0 +1,14 @@
+llm:
+  model: "llama-3.3-70b-versatile"
+  api_key_env: "GROQ_API_KEY"
+
+embeddings:
+  model: "all-MiniLM-L6-v2"
+
+vectordb:
+  persist_directory: "./chroma_db"
+  collection_name: "rag_collection"
+
+chunking:
+  chunk_size: 500
+  chunk_overlap: 50
